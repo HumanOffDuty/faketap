@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=FakeTap
+Comment=Unofficial wireless remote for Osmo Pocket 4P
+Exec=/home/pi/frametap/app/frametap.sh
+Icon=share/images/camera1.png
+Terminal=false

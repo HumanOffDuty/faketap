@@ -1,0 +1,18 @@
+FakeTap
+Wireless remote for DJI Osmo Pocket 4P running on M5Stack CardputerZero.
+
+This project is licensed under the MIT License (see LICENSE), except
+app/duml.py and app/datalink.py, which are ported from OpenCine
+(https://github.com/erik-sutton95/OpenCine) and modified, and remain under the
+Apache License 2.0 (full text in LICENSE-APACHE-2.0):
+
+  OpenCine
+  Copyright 2026 Erik Sutton and OpenCine contributors
+
+Protocol knowledge also comes from the OpenPocketCine handbook
+(https://github.com/erik-sutton95/OpenPocketCine, Apache License 2.0).
+
+This project is not affiliated with or endorsed by SZ DJI Technology Co., Ltd.
+"DJI", "Osmo", "Osmo Pocket", "FrameTap" and "Mimo" are trademarks of
+SZ DJI Technology Co., Ltd., used for identification only.
+No DJI SDK or proprietary DJI documentation is included in this project.

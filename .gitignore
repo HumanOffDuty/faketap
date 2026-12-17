@@ -1,0 +1,15 @@
+# Device secrets: Osmo SoftAP password and home Wi-Fi profile name. Never commit.
+state/*
+!state/.gitkeep
+
+# Runtime output (captures, logs) - large and may contain private data
+logs/
+
+# Third-party reference files fetched for study (Apache-2.0 / MIT upstreams). Not redistributed here.
+ref/
+
+__pycache__/
+*.pyc
+
+# private pre-release review notes (kept locally, not published)
+notes/LICENSE-REVIEW.md
